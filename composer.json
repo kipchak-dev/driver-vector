@@ -38,7 +38,7 @@
     },
     "require-dev": {
         "doctrine/dbal": "^4",
-        "openai-php/client": "^0.20",
+        "openai-php/client": "^0.22",
         "phpunit/phpunit": "^12"
     },
     "suggest": {
